@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "skills": [
+    {
+      "id": "windows-ru-scripting",
+      "category": "development",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Кодировки, кавычки и проверка скриптов в Windows."
+    },
+    {
+      "id": "video-source-format",
+      "category": "media",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Проверка формата видео и совместимости с монтажом."
+    },
+    {
+      "id": "telegram-watch-report",
+      "category": "operations",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Наблюдение за одним разрешённым Telegram-ботом без отправки сообщений."
+    }
+  ]
+}
