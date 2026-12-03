@@ -342,6 +342,41 @@ def update():
     git("merge", "--ff-only", candidate)
     print("Updated the local checkout. Existing library links now see the new version.")
 
+def source_skill_ids(repository):
+    """Read only tracked skill IDs, not source blobs or working files."""
+    repository = safe_chain(repository.absolute())
+    cmd = ["git", "-C", str(repository)]
+    options = dict(stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=30, check=True)
+    try:
+        top = subprocess.run(cmd + ["rev-parse", "--show-toplevel"], **options).stdout
+        if normalized(Path(top.decode("utf-8").strip())) != normalized(repository):
+            raise PolicyError("--source must point to a Git checkout root")
+        listing = subprocess.run(
+            cmd + ["ls-tree", "-r", "-z", "--full-tree", "HEAD", "--", "skills/"],
+            **options,
+        ).stdout
+    except (OSError, UnicodeError, subprocess.SubprocessError):
+        raise PolicyError("cannot read the source skill inventory") from None
+    ids = set()
+    for entry in listing.split(b"\0"):
+        if not entry:
+            continue
+        attributes, raw_path = entry.split(b"\t", 1)
+        fields = raw_path.decode("utf-8").split("/")
+        if fields[-1] != "SKILL.md":
+            continue
+        if not ((len(fields) == 5 and fields[1] == "vendor") or
+                (len(fields) == 4 and fields[1] != "vendor")):
+            continue
+        slug = fields[-2]
+        if not SLUG.fullmatch(slug) or attributes.split()[0] not in {b"100644", b"100755"}:
+            raise PolicyError("source skill inventory contains a nonportable name or link")
+        ids.add(slug)
+    if not ids:
+        raise PolicyError("no skill IDs in the source checkout")
+    return ids
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     subs = parser.add_subparsers(dest="command", required=True)
@@ -357,11 +392,27 @@ def main():
         sub.add_argument("--agent", choices=TARGETS, required=command != "list")
         if command in {"plan", "install"}:
             sub.add_argument("--skills-dir", type=Path, help="override the default agent skills directory")
+    coverage = subs.add_parser("coverage", help="compare source Git skill IDs without reading contents")
+    coverage.add_argument("--source", type=Path, required=True, help="root of the source checkout")
+    coverage_ref = coverage.add_mutually_exclusive_group()
+    coverage_ref.add_argument("--ref", help="check the public catalog from a commit")
+    coverage_ref.add_argument("--staged", action="store_true", help="check the exact Git index")
     subs.add_parser("update", help="opt-in validated fast-forward of a clean main branch")
     args = parser.parse_args()
     try:
         if args.command == "update":
             update()
+            return 0
+        if args.command == "coverage":
+            public = validate(git_blobs(staged=args.staged, ref=args.ref) if
+                              args.staged or args.ref else work_blobs())
+            expected = source_skill_ids(args.source)
+            actual = {skill["id"] for skill in public}
+            missing = sorted(expected - actual)
+            if missing:
+                raise PolicyError(f"public coverage {len(expected & actual)}/{len(expected)}; "
+                                  "missing IDs: " + ", ".join(missing))
+            print(f"OK: {len(expected)}/{len(expected)} source skill IDs have public entries.")
             return 0
         if args.command == "check":
             if args.range:

@@ -2,6 +2,252 @@
   "version": 1,
   "skills": [
     {
+      "id": "agent-workflow",
+      "category": "agents",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Уточнение задачи, выбор ролей и проверка результата агента."
+    },
+    {
+      "id": "brainstorming",
+      "category": "agents",
+      "agents": [
+        "claude"
+      ],
+      "summary": "Уточнение задачи и выбор дизайна до реализации."
+    },
+    {
+      "id": "file-links",
+      "category": "agents",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Работа с переносимыми ссылками на файлы."
+    },
+    {
+      "id": "jules",
+      "category": "agents",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Работа с явно согласованными заданиями программирования."
+    },
+    {
+      "id": "research-team",
+      "category": "agents",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Организация параллельного исследования с проверкой источников."
+    },
+    {
+      "id": "writing-plans",
+      "category": "agents",
+      "agents": [
+        "claude"
+      ],
+      "summary": "Разбиение согласованной работы на проверяемые шаги."
+    },
+    {
+      "id": "watch-executors",
+      "category": "automation",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Проверка работоспособности исполнителей без изменения среды."
+    },
+    {
+      "id": "watch-tasks",
+      "category": "automation",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Проверка статуса фоновых задач и отчёт о сбоях."
+    },
+    {
+      "id": "windows-gui-automation",
+      "category": "automation",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Управление интерфейсом Windows с проверкой результата."
+    },
+    {
+      "id": "local-models",
+      "category": "data",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Выбор и локальная проверка моделей по доступным ресурсам."
+    },
+    {
+      "id": "deepseek-api",
+      "category": "development",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Интеграция DeepSeek API через локальную настройку ключа."
+    },
+    {
+      "id": "emil-design-eng",
+      "category": "development",
+      "agents": [
+        "claude"
+      ],
+      "summary": "Детали интерфейса и осмысленная анимация."
+    },
+    {
+      "id": "find-docs",
+      "category": "development",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude"
+      ],
+      "summary": "Поиск документации по версии библиотеки."
+    },
+    {
+      "id": "frontend-design",
+      "category": "development",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude"
+      ],
+      "summary": "Проектирование и проверка выразительного интерфейса."
+    },
+    {
+      "id": "git-publish",
+      "category": "development",
+      "agents": [
+        "codex"
+      ],
+      "summary": "Подготовка проверенного коммита и отправка в согласованный Git-репозиторий."
+    },
+    {
+      "id": "mac-standalone-tools",
+      "category": "development",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Подготовка и проверка самостоятельных инструментов на macOS."
+    },
+    {
+      "id": "mwapi-claude",
+      "category": "development",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Подключение совместимого API через собственную конфигурацию."
+    },
+    {
+      "id": "new-project",
+      "category": "development",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Создание переносимого каркаса проекта из шаблона."
+    },
+    {
+      "id": "project-structure",
+      "category": "development",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Документация, каталоги и контекст проекта."
+    },
+    {
+      "id": "shadcn",
+      "category": "development",
+      "agents": [
+        "claude"
+      ],
+      "summary": "Выбор, настройка и проверка UI-компонентов."
+    },
+    {
+      "id": "systematic-debugging",
+      "category": "development",
+      "agents": [
+        "claude"
+      ],
+      "summary": "Локализация причины ошибки до внесения исправления."
+    },
+    {
+      "id": "tailwindcss",
+      "category": "development",
+      "agents": [
+        "claude"
+      ],
+      "summary": "Стилизация интерфейса и проверка Tailwind CSS."
+    },
+    {
+      "id": "ui-ux-pro-max",
+      "category": "development",
+      "agents": [
+        "claude"
+      ],
+      "summary": "Проектирование UI с проверкой доступности и согласованности."
+    },
+    {
+      "id": "web-design-guidelines",
+      "category": "development",
+      "agents": [
+        "claude"
+      ],
+      "summary": "Ревью веб-интерфейса по проверяемым критериям."
+    },
+    {
+      "id": "web-long-operations",
+      "category": "development",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Долгие операции в браузере: ожидание, проверка и остановка."
+    },
+    {
       "id": "windows-ru-scripting",
       "category": "development",
       "agents": [
@@ -13,6 +259,82 @@
       "summary": "Кодировки, кавычки и проверка скриптов в Windows."
     },
     {
+      "id": "yandex-ai-studio",
+      "category": "development",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Подключение Yandex AI Studio через локальные параметры."
+    },
+    {
+      "id": "channel-banner",
+      "category": "media",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Подготовка баннера канала и проверка кадрирования."
+    },
+    {
+      "id": "peak-moments",
+      "category": "media",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Поиск пиков и интересных моментов по сигналу видео."
+    },
+    {
+      "id": "reaction-tagging",
+      "category": "media",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Разметка реакций и таймкодов в видеоматериале."
+    },
+    {
+      "id": "remotion-best-practices",
+      "category": "media",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude"
+      ],
+      "summary": "Проектирование и проверка видео на React в Remotion."
+    },
+    {
+      "id": "uniquify-batch",
+      "category": "media",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Пакетная нормализация формата собственных видеоматериалов."
+    },
+    {
+      "id": "video-frame-sheets",
+      "category": "media",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Создание листов кадров для просмотра и сравнения."
+    },
+    {
       "id": "video-source-format",
       "category": "media",
       "agents": [
@@ -22,6 +344,47 @@
         "codex"
       ],
       "summary": "Проверка формата видео и совместимости с монтажом."
+    },
+    {
+      "id": "antigravity",
+      "category": "operations",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Настройка разрешённого рабочего окружения Antigravity без личных профилей."
+    },
+    {
+      "id": "desktop-commander-bridge",
+      "category": "operations",
+      "agents": [
+        "claude"
+      ],
+      "summary": "Безопасная передача локальной задачи инструментам рабочего стола."
+    },
+    {
+      "id": "remote-secret-drop",
+      "category": "operations",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Безопасное предоставление секретов через защищённое хранилище."
+    },
+    {
+      "id": "telegram-bot-control",
+      "category": "operations",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Проверка статуса авторизованного Telegram-бота."
     },
     {
       "id": "telegram-watch-report",
