@@ -281,6 +281,17 @@
       "summary": "Подготовка баннера канала и проверка кадрирования."
     },
     {
+      "id": "image-and-graphics",
+      "category": "media",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Подготовка изображений, типографики и прозрачных оверлеев с проверкой готового экспорта."
+    },
+    {
       "id": "peak-moments",
       "category": "media",
       "agents": [
