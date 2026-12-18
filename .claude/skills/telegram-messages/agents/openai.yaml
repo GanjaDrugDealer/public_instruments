@@ -1,0 +1,4 @@
+interface:
+  display_name: "Сообщения Telegram"
+  short_description: "Чтение постов, поиск в чате и отправка согласованного ответа через Telethon."
+  default_prompt: "Используй $telegram-messages для этой задачи."

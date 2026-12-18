@@ -1,0 +1,4 @@
+interface:
+  display_name: "Скачивание медиа"
+  short_description: "Проверка подборок и загрузка файлов по ссылкам"
+  default_prompt: "Используй $media-download для загрузки по ссылке и проверки результата."

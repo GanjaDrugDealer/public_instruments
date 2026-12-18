@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chrome через прокси"
+  short_description: "Отдельный профиль Chrome с SOCKS5, удалённым DNS и повторным подключением."
+  default_prompt: "Используй $proxy-chrome для этой задачи."

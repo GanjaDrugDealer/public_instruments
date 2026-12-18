@@ -1,0 +1,503 @@
+{
+  "version": 1,
+  "skills": [
+    {
+      "id": "agent-workflow",
+      "category": "agents",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Выбор исполнителя и цены, ТЗ по шаблону и приёмка работы агента по диффу с git и без."
+    },
+    {
+      "id": "brainstorming",
+      "category": "agents",
+      "agents": [
+        "claude"
+      ],
+      "summary": "Уточнение задачи и выбор дизайна до реализации."
+    },
+    {
+      "id": "file-links",
+      "category": "agents",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Формат ссылок на локальные файлы: Windows, macOS, UNC, пробелы, кириллица, скобки, # и %."
+    },
+    {
+      "id": "jules",
+      "category": "agents",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Работа с явно согласованными заданиями программирования."
+    },
+    {
+      "id": "research-team",
+      "category": "agents",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Исследование командой разведчиков по направлениям с проверкой источников, злым редактором и рабочим планом; без субагентов — последовательными проходами."
+    },
+    {
+      "id": "writing-plans",
+      "category": "agents",
+      "agents": [
+        "claude"
+      ],
+      "summary": "Разбиение согласованной работы на проверяемые шаги."
+    },
+    {
+      "id": "clean-ip",
+      "category": "automation",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Чтение публичных страниц через SOCKS5 с диагностикой перенаправлений и возобновлением партии."
+    },
+    {
+      "id": "editorial-review",
+      "category": "automation",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Финальная редактура в копии Google Docs с проверкой замечаний, полной редполитикой, критериями главного редактора и учётом расхода Claude через MWAPI. Бесплатная автопроверка оформления, повторов и ссылок."
+    },
+    {
+      "id": "google-docs-editing",
+      "category": "automation",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Свой клиент Google Docs: закрытая копия, предложения, комментарии к фразам и ответы в ветках без повторной записи, с проверкой сохранения и авторства."
+    },
+    {
+      "id": "media-download",
+      "category": "automation",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Загрузка медиа и прямых файлов по ссылкам, проверка подборок и докачка новых записей через yt-dlp."
+    },
+    {
+      "id": "proxy-chrome",
+      "category": "automation",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Отдельный профиль Chrome с SOCKS5, удалённым DNS и повторным подключением."
+    },
+    {
+      "id": "telegram-messages",
+      "category": "automation",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Чтение постов, поиск в чате и отправка согласованного ответа через Telethon."
+    },
+    {
+      "id": "watch-executors",
+      "category": "automation",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Фоновое ожидание отчётов исполнителей и приёмка сдачи по ТЗ, диффу и собственным проверкам."
+    },
+    {
+      "id": "watch-tasks",
+      "category": "automation",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Фоновое слежение исполнителя за папкой задач проекта: новые ТЗ и задачи, выданные до запуска."
+    },
+    {
+      "id": "windows-gui-automation",
+      "category": "automation",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Управление окнами Windows через pywinauto без мыши, снимок всех мониторов и проверка результата."
+    },
+    {
+      "id": "local-models",
+      "category": "data",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Выбор локальной модели (OpenAI-совместимый сервер или Ollama), вызов из кода с JSON по схеме и проверка на задаче."
+    },
+    {
+      "id": "source-research",
+      "category": "data",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Поиск первоисточников, чтение сложных страниц и возобновляемая проверка фактов."
+    },
+    {
+      "id": "deepseek-api",
+      "category": "development",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Список моделей и запросы к официальному API DeepSeek: ключ из переменной, файла или хранилища Windows, таймаут, частичный ответ и офлайн-тест."
+    },
+    {
+      "id": "emil-design-eng",
+      "category": "development",
+      "agents": [
+        "claude"
+      ],
+      "summary": "Детали интерфейса и осмысленная анимация."
+    },
+    {
+      "id": "find-docs",
+      "category": "development",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude"
+      ],
+      "summary": "Поиск документации по версии библиотеки."
+    },
+    {
+      "id": "frontend-design",
+      "category": "development",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude"
+      ],
+      "summary": "Проектирование и проверка выразительного интерфейса."
+    },
+    {
+      "id": "git-publish",
+      "category": "development",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Проверенный коммит и push в согласованную ветку со сверкой учётной записи, удалённого хеша и прогона CI."
+    },
+    {
+      "id": "mac-standalone-tools",
+      "category": "development",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Установка инструментов командной строки на macOS без Homebrew: официальные сборки в bin/ со сверкой хеша."
+    },
+    {
+      "id": "mwapi-claude",
+      "category": "development",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Запросы к Claude через MWAPI с потоковым сохранением текста и продолжением после лимита."
+    },
+    {
+      "id": "new-project",
+      "category": "development",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Создание переносимого каркаса проекта из шаблона."
+    },
+    {
+      "id": "project-structure",
+      "category": "development",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Документация, каталоги и контекст проекта."
+    },
+    {
+      "id": "shadcn",
+      "category": "development",
+      "agents": [
+        "claude"
+      ],
+      "summary": "Выбор, настройка и проверка UI-компонентов."
+    },
+    {
+      "id": "systematic-debugging",
+      "category": "development",
+      "agents": [
+        "claude"
+      ],
+      "summary": "Локализация причины ошибки до внесения исправления."
+    },
+    {
+      "id": "tailwindcss",
+      "category": "development",
+      "agents": [
+        "claude"
+      ],
+      "summary": "Стилизация интерфейса и проверка Tailwind CSS."
+    },
+    {
+      "id": "ui-ux-pro-max",
+      "category": "development",
+      "agents": [
+        "claude"
+      ],
+      "summary": "Проектирование UI с проверкой доступности и согласованности."
+    },
+    {
+      "id": "web-design-guidelines",
+      "category": "development",
+      "agents": [
+        "claude"
+      ],
+      "summary": "Ревью веб-интерфейса по проверяемым критериям."
+    },
+    {
+      "id": "web-long-operations",
+      "category": "development",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Долгие операции в своей веб-службе или боте: фоновая задача, защита от двойной отправки, таймауты по объёму, nginx и разбор обрывов."
+    },
+    {
+      "id": "windows-ru-scripting",
+      "category": "development",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Кодировки, кавычки, Git Bash и фоновые запуски со сроком в скриптах на русскоязычной Windows."
+    },
+    {
+      "id": "yandex-ai-studio",
+      "category": "development",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Проверка IAM-доступа yc и разовый запрос к модели по подписке Yandex AI Studio; сквозной вызов пока не подтверждён."
+    },
+    {
+      "id": "channel-banner",
+      "category": "media",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Шапка YouTube-канала: безопасная зона, превью обрезки через ffmpeg и выгрузка HTML в JPG через headless Chrome."
+    },
+    {
+      "id": "image-and-graphics",
+      "category": "media",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Картинки и прозрачные PNG-оверлеи с точным текстом: макет в HTML, выгрузка через headless Chrome, проверка альфы, шрифта и наложения через ffmpeg."
+    },
+    {
+      "id": "peak-moments",
+      "category": "media",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Пики движения и громкости в видео: отрезки для реакций и окно монтажа для исходника, с офлайн-тестом на синтетике ffmpeg."
+    },
+    {
+      "id": "reaction-tagging",
+      "category": "media",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Слепая разметка эмоций на роликах-реакциях по листам кадров и переименование по тегам с пробным планом и журналом отката."
+    },
+    {
+      "id": "remotion-best-practices",
+      "category": "media",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude"
+      ],
+      "summary": "Проектирование и проверка видео на React в Remotion."
+    },
+    {
+      "id": "template-montage",
+      "category": "media",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Шаблонный монтаж вертикального ролика 1080×1920: реакция, исходник и свой баннер с паузой перед пиком, статусами и проверками."
+    },
+    {
+      "id": "uniquify-batch",
+      "category": "media",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Пакетная нормализация формата собственных видеоматериалов."
+    },
+    {
+      "id": "video-frame-sheets",
+      "category": "media",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Листы кадров в пиках движения с обезличенными номерами роликов для слепой оценки."
+    },
+    {
+      "id": "video-source-format",
+      "category": "media",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Проверка видео под монтаж через ffprobe и монтажная копия на macOS и Windows без перезаписи оригинала."
+    },
+    {
+      "id": "antigravity",
+      "category": "operations",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Antigravity CLI без личных профилей: вход, квоты и пороги остатка, JSON по схеме из кода, разбор скриншотов, очередь картинок."
+    },
+    {
+      "id": "desktop-commander-bridge",
+      "category": "operations",
+      "agents": [
+        "claude"
+      ],
+      "summary": "Ловушки Desktop Commander и моста remote-devices при работе Claude с Windows-машиной и их обходы."
+    },
+    {
+      "id": "remote-secret-drop",
+      "category": "operations",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Приём секрета с телефона через одноразовую HTTPS-страницу на своём сервере с записью в .env без передачи значения в чат."
+    },
+    {
+      "id": "telegram-bot-control",
+      "category": "operations",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Разовое чтение недавних ответов одного разрешённого Telegram-бота со временем UTC+3."
+    },
+    {
+      "id": "telegram-watch-report",
+      "category": "operations",
+      "agents": [
+        "agy",
+        "antigravity",
+        "claude",
+        "codex"
+      ],
+      "summary": "Наблюдение за одним разрешённым Telegram-ботом без отправки сообщений: сводка по времени Стамбула, пауза при лимите и коды возврата для службы."
+    }
+  ]
+}

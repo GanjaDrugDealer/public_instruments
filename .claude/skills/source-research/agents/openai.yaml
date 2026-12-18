@@ -1,0 +1,4 @@
+interface:
+  display_name: "Проверка источников"
+  short_description: "Поиск первоисточников, чтение сложных страниц и возобновляемая проверка фактов."
+  default_prompt: "Используй $source-research для этой задачи."

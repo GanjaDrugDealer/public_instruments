@@ -1,0 +1,15 @@
+# Machine state and credentials never go into the public tree.
+.env
+.env.*
+!.env.example
+*.local.*
+*.session
+*.session-journal
+*.pem
+*.key
+*.log
+data/
+out/
+__pycache__/
+.venv/
+.pytest_cache/
