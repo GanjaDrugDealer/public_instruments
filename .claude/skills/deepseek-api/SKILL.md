@@ -28,6 +28,8 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\save-key.ps1
 ## Проверка и вызов
 
 1. Перед первым вызовом сверь `models`: имя модели по умолчанию могло устареть. Если `deepseek-flash` в списке нет, передавай `--model` с актуальным именем.
+
+   Сверено 19.12.2026 (Стамбул): `models` отдаёт `deepseek-flash` (сейчас DeepSeek-V4.1-Flash-1214, обновление от 14.12.2026 без смены имени и цены) и `deepseek-v4-pro`. Имена `deepseek-chat` и `deepseek-reasoner` отключены с 24.07.2026, `deepseek-v4-flash` перенаправляется на Flash. Скрипт выключает рассуждение полем `thinking`; без него API включает рассуждение по умолчанию (`reasoning_effort: high`), и ответ стоит дороже. [Журнал изменений API](https://api-docs.deepseek.com/updates/).
 2. Сделай короткий пробный вызов, затем рабочий.
 
 Примеры из папки скилла:
